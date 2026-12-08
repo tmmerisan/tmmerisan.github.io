@@ -17,7 +17,7 @@ Contact: [tony.tech.arp@proton.me](mailto:tony.tech.arp@proton.me)
 
 This site does not use analytics, advertising, tracking pixels, comments or user accounts, and it does not set cookies.
 
-- **Theme preference.** The light/dark theme choice is stored in your browser's local storage so the site can remember it. It stays on your device and is never sent to me.
+- **Theme preference.** The light/dark theme choice is stored in your browser's local and session storage so the site can remember it. It stays on your device and is never sent to me.
 - **Hosting.** The site is served by GitHub Pages. GitHub may log technical data such as IP addresses when pages are requested, under its own privacy statement. I do not have access to those logs.
 - **DNS.** The domain is managed through Cloudflare, used for DNS only.
 - **Email.** If you write to me, I will use your address only to reply, and I will not share it.
