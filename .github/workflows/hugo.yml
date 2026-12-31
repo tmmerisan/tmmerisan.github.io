@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     env:
-      HUGO_VERSION: '0.147.9'
+      HUGO_VERSION: '0.163.3'
 
     steps:
       - uses: actions/checkout@v4
